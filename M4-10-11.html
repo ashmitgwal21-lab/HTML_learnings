@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms</title>
+</head>
+<body>
+    <h2>Forms in Html:</h2>
+    <form action="" >
+        <label for="fname">First Name:</label>
+        <input type="text" minlength = "5" maxlength="10" id="fname" value="Goku" required/>
+        <br><br>
+
+        <label for="lname">Last Name:</label>
+        <input type="text" minlength = "5" maxlength="10" id="lname" disabled/>
+        <br><br>
+
+        <label for="age">Age:</label>
+        <input type="number" id="age" required/>
+        <br><br>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" required/>
+        <br><br>
+
+        <label for="doj">Date of Joining:</label>
+        <input type="date" id="doj" required/>
+        <br><br>
+
+        <label>Password:</label>
+        <input type="password" />
+        <br><br>
+
+        <p>Enter your shirt Size</p>
+        <input type="radio" name="shirtsize" id="small" value="small"/>
+        <label for="small">Small</label>
+        <input type="radio" name="shirtsize" id="medium" value="medium"/>
+        <label for="medium">Medium</label>
+        <input type="radio" name="shirtsize" id="large" value="large"/>
+        <label for="large">Large</label>
+        <br><br>
+
+        <p>Enter your shirt Size</p>
+        <input type="checkbox" name="shirtsize" id="small" value="small"/>
+        <label for="small">Small</label>
+        <input type="checkbox" name="shirtsize" id="medium" value="medium" checked/>
+        <label for="medium">Medium</label>
+        <input type="checkbox" name="shirtsize" id="large" value="large"/>
+        <label for="large">Large</label>
+        <br><br>
+
+        <label for="color">Color:</label>
+        <input type="color" id="color" />
+        <br><br>
+
+        <label for="payment">Please Select Your payment method:</label>
+        <select name="payment" id="payment">
+            <option value="creditcard">Credit Card</option>
+            <option value="debitcard">Debit Card</option>
+            <option value="paypal">Paypal</option>
+        </select>
+
+        <br><br>
+        <label for="cmts">Please Give me Your Feedback:</label>
+        <textarea name="cmt" id="cmts" rows="12" cols="22" placeholder="provide your valuable comment"></textarea>
+        <br><br>
+
+        <input type="reset" />
+        <input type="submit" />
+
+    </form>    
+</body>
+</html>
